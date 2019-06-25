@@ -69,21 +69,21 @@ _Controller_ takes in user commands. It is like a glue between the model and vie
 
 **STORAGES**
 
-* Store: Creates a new client side storage object and will create an empty collection if no collection already exists.
+* _Store_: Creates a new client side storage object and will create an empty collection if no collection already exists.
 
-* find: finds items based on a query given as a JS object
+* _find_: finds items based on a query given as a JS object
 
-* findAll: will retrieve all data from the collection
+* _findAll_: will retrieve all data from the collection
 
-* save: will save the given data to the Database. If no item exists it will create a new item, otherwise it'll simply update an existing item's properties
+* _save_: will save the given data to the Database. If no item exists it will create a new item, otherwise it'll simply update an existing item's properties
 
-* remove: will remove an item from the Store based on its ID
+* _remove_: will remove an item from the Store based on its ID
 
-* drop: will drop all storage and start fresh
+* _drop_: will drop all storage and start fresh
 
 
 **VIEW**
-* View: contain methods to display the data to the user and to visualize the app.
+* _view_: contain methods to display the data to the user and to visualize the app.
 
 **HELPER**
 
@@ -91,9 +91,9 @@ There are methods for the interaction with the DOM like get elements by CSS sele
 
 **TEMPLATE**
 
-* Template: Sets up defaults for all the Template methods such as a default template
+* _Template_: Sets up defaults for all the Template methods such as a default template
 
-* itemCounter: Displays a counter of how many to dos are left to complete
+* _itemCounter_: Displays a counter of how many to dos are left to complete
 
-* clearCompletedButton: Updates the text within the "Clear completed" button
+* _clearCompletedButton_: Updates the text within the "Clear completed" button
 
