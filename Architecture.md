@@ -40,4 +40,29 @@ _Controller_ takes in user commands. It is like a glue between the model and vie
 **FILES/CSS**
 * contains the CSS-files for the application
 
+## Prototyps and Parameter of the applications JS-Files
 
+**Prototyps of the Controller**
+* _setView_: Loads and initialises the view
+
+* _showAll_: All items were displayed in the todo-list
+
+* _showActive_: Renders all active/uncompleted tasks
+
+* _showComplited_: Renders all completed tasks
+
+* _addItem_: add an item and save the item in the local storage with ID
+
+* _editItem_: begin to editing mode and match the correct ID of the idem
+
+* _editItemSave_: Finishes the item editing mode successfully with the correct ID
+
+* _editItemCancel_: Cancels the item editing mode.
+
+* _removeItem_: it'll find the DOM element matching that ID, remove it from the DOM and also remove it from storage.
+
+* _removeCompletedItems_: Will remove all completed items from the DOM and storage.
+
+* _toggleCompleted_: Give it an ID of a model and a checkbox and it will update the item in storage based on the checkbox's state.
+
+* _toggleAll_: Will toggle ALL checkboxes' on/off state and completeness of models. Just pass in the event object
