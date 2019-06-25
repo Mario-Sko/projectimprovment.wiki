@@ -40,7 +40,7 @@ _Controller_ takes in user commands. It is like a glue between the model and vie
 **FILES/CSS**
 * contains the CSS-files for the application
 
-## Prototyps and Parameter of the applications JS-Files
+## Prototyps of the applications JS-Files
 
 **Prototyps of the Controller**
 * _setView_: Loads and initialises the view
@@ -66,3 +66,34 @@ _Controller_ takes in user commands. It is like a glue between the model and vie
 * _toggleCompleted_: Give it an ID of a model and a checkbox and it will update the item in storage based on the checkbox's state.
 
 * _toggleAll_: Will toggle ALL checkboxes' on/off state and completeness of models. Just pass in the event object
+
+**STORAGES**
+
+* Store: Creates a new client side storage object and will create an empty collection if no collection already exists.
+
+* find: finds items based on a query given as a JS object
+
+* findAll: will retrieve all data from the collection
+
+* save: will save the given data to the Database. If no item exists it will create a new item, otherwise it'll simply update an existing item's properties
+
+* remove: will remove an item from the Store based on its ID
+
+* drop: will drop all storage and start fresh
+
+
+**VIEW**
+* View: contain methods to display the data to the user and to visualize the app.
+
+**HELPER**
+
+There are methods for the interaction with the DOM like get elements by CSS selector, Attach a handler to event for all elements that match the selector or find the element's parent with the given tag name
+
+**TEMPLATE**
+
+* Template: Sets up defaults for all the Template methods such as a default template
+
+* itemCounter: Displays a counter of how many to dos are left to complete
+
+* clearCompletedButton: Updates the text within the "Clear completed" button
+
