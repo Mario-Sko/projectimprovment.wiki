@@ -4,18 +4,40 @@
 The app is written in Vanilla JS with MVC (Model View Controller)
 
 _Model_ is the place where all data is stored and doesn’t know about the views and controllers
-
 _View_ is what the user can see. Besides the user are able to interact with the app
-
 _Controller_ takes in user commands. It is like a glue between the model and view. It sends commands to the model for data updates and sends instructions to view to update interface.
 
-Advantage of the MVC:
+**Advantage of the MVC:**
 * Faster development process
 * Ability to provide multiple views
 * Support for asynchronous techniqu
 
-Disadvantages of the MVC:
+**Disadvantages of the MVC:**
 * Increase the system architecture and implementation complexity
 * In view of low efficiency model of data access (view may require multiple calls to get enough to display data)
 
-## Files of the Application
+## Folder Structure of the Application
+
+**Root Folder**
+* index.html : This is the main page of the application. It load all the javascript and CSS files
+* package.json : You find the package dependencies for the project
+
+**root/js**
+* app.js: Sets up a new Todo list and use all MVC componets with the helper files.
+* controller.js: takes a model and view and acts as the controller between the
+* helpers.js contains methods for the interaction with the DOM
+* model.js: contains functions to manages the data of the application
+* store.js: creates a local storage object. The storage is only in the cache.
+* view.js: contains methods to display the data to the user and to visualize the app.
+
+**root/node_modules**
+* jasmine-core folder: contains to write automated test with Jasmine Framework. Jasmine Framwork tests the application
+
+**root/test**
+* controllerSpec.js: contains all the unit tests with the Jasmine Framework
+* specRunner.html: shows the results of the unit tests
+
+**FILES/CSS**
+* contains the CSS-files for the application
+
+
