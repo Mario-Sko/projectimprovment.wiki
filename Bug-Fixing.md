@@ -79,8 +79,10 @@ In /js/store.js file there was a conflict between duplicate IDs.
 
 **Fix:**
 
- ``Store.prototype.save = function (updateData, callback, id) {``
-    ``var data = JSON.parse(localStorage[this._dbName]);``
+ ```
+    Store.prototype.save = function (updateData, callback, id) {
+    var data = JSON.parse(localStorage[this._dbName]);
+```
     ``var todos = data.todos;``
 
     ``callback = callback || function () {};``
