@@ -3,19 +3,19 @@ I used the Chrome DevTools
 The application loads quite quickly. It is written in pure javascript and it doesn't have any images, videos, font libraries, etc. The app doesn't load anythings from external CDN servers either. The load tests were made by different network speeds. Result examples will be attached as images below later.
 
 
-## Page Load - Normal Internet Speed
+### Page Load - Normal Internet Speed
 ![](https://github.com/Mario-Sko/projectimprovment/blob/master/openClassroomsAppImage/loadingAppNormalInternet.PNG)
 
-## Page Load - 3G Fast Internet Speed
+### Page Load - 3G Fast Internet Speed
 ![](https://github.com/Mario-Sko/projectimprovment/blob/master/openClassroomsAppImage/loadingApp3Gfast.PNG)
 
-## Page Load - 3G Slow Internet Speed
+### Page Load - 3G Slow Internet Speed
 ![](https://github.com/Mario-Sko/projectimprovment/blob/master/openClassroomsAppImage/loadingApp3Gslow.PNG)
 
-## Making Todos
+### Making Todos
 ![](https://github.com/Mario-Sko/projectimprovment/blob/master/openClassroomsAppImage/entry.PNG)
 
-## Deleting Todos
+### Deleting Todos
 ![](https://github.com/Mario-Sko/projectimprovment/blob/master/openClassroomsAppImage/delete.PNG)
 
 After fixing bugs the TodoListMe has better results in the audits than the competitor Todo app. Almost all categories has 100 procents. The results are:
@@ -34,7 +34,7 @@ The advantage are for example:
 * It uses only a very small portion of the phone’s memory.
 should be not optimised. 
 
-The Todo app should improved with this points
+The Todo app should improved with these points
 * The app doesn’t responds with a 200 when offline. You should develop a service worker. Thus the app can work offline.
 * The app should have:
 	1. custom splash screen
