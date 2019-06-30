@@ -135,7 +135,7 @@ The label tag with the for attribute has no id attribute in the input tag. But i
 `<label for="toggle-all">Mark all as complete</label>`
 
 ## 5. Bug
-The url contend is not encoded
+The url contend is not encoded in the css/index.css
 
 1.Bug:
 ```
@@ -154,6 +154,7 @@ content: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" wi
 .todo-list li .toggle:after{
      content: 
 url('data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2240%22%20height%3D%2240%22%20viewBox%3D%22-10%20-18%20100%20135%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2250%22%20fill%3D%22none%22%20stroke%3D%22%23ededed%22%20stroke-width%3D%223%22/%3E%3C/svg%3E');
+}
 ```
 
 2.Fix:
@@ -163,5 +164,37 @@ content:
 url('data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2240%22%20height%3D%2240%22%20viewBox%3D%22-10%20-18%20100%20135%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2250%22%20fill%3D%22none%22%20stroke%3D%22%23bddad5%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20fill%3D%22%235dc2af%22%20d%3D%22M72%2025L42%2071%2027%2056l-4%204%2020%2020%2034-52z%22%2F%3E%3C%2Fsvg%3E')
 }
 ```
+6. Bugs to improve the Accessibility in the Audit of Chrome DevTools in the css/index.css
+```
+body {
+	...
+	/*background: #f5f5f5;
+	change to: */
+	background: #fafafa;
+        ...
+}
+```
 
+```
+.todoapp h1 {
+	...
+	/*color: rgba(175, 47, 47, 0.15);
+	change to: */	
+	color: rgba(175, 47, 47, 0.8);
+        ...
+}
+```
+
+```
+.info {
+        ....
+	margin: 65px auto 0;
+	/*color: #bfbfbf;
+	change to: */
+        color: #8737373;
+        ...
+}
+```
+
+ 
 
