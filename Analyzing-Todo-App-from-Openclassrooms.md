@@ -7,7 +7,7 @@ The application loads quite quickly. It is written in pure javascript and it doe
 ![](https://github.com/Mario-Sko/projectimprovment/blob/master/openClassroomsAppImage/loadingAppNormalInternet.PNG)
 
 ## Page Load - 3G Fast Internet Speed
-https://github.com/Mario-Sko/projectimprovment/blob/master/openClassroomsAppImage/loadingApp3Gfast.PNG
+![](https://github.com/Mario-Sko/projectimprovment/blob/master/openClassroomsAppImage/loadingApp3Gfast.PNG)
 
 ## Page Load - 3G Slow Internet Speed
 ![](https://github.com/Mario-Sko/projectimprovment/blob/master/openClassroomsAppImage/loadingApp3Gslow.PNG)
