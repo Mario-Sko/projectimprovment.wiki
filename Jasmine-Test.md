@@ -51,15 +51,33 @@ it('should highlight "All" filter by default', function () {
 ```
 5. added Test in line 168
 ```
-	it('should highlight "Active" filter when switching to active view', function () {
+it('should highlight "Active" filter when switching to active view', function () {
 	// TODO: write test
 	setUpModel([]);
 
 	subject.setView("#/active");
 	expect(view.render).toHaveBeenCalledWith("setFilter", "active");
-	});
+});
 ```
-6. added Test in line 194
+6. added Test in line 178
+```
+it('should toggle all todos to completed', function () {
+	// TODO: write test
+	var todo = { id: 42, title: "my todo", completed: true };
+	setUpModel([todo]);
+
+	subject.setView("");
+
+	view.trigger("toggleAll", { completed: true });
+
+	expect(model.update).toHaveBeenCalledWith(
+		42,
+		{ completed: true },
+		jasmine.any(Function)
+	);
+});
+```
+7. added Test in line 194
 ```
 it('should update the view', function () {
 	// TODO: write test
@@ -77,13 +95,33 @@ it('should update the view', function () {
       	
 });
 ```
-7. added Test in line
+8. added Test in line 213
 ```
+it('should add a new todo to the model', function () {
+	// TODO: write test
+	setUpModel([]);
 
-```
-8. added Test in line
-```
+	subject.setView("");
+	view.trigger("newTodo", "A new to do item");
 
+	expect(model.create).toHaveBeenCalledWith(
+		"A new to do item",
+		jasmine.any(Function)
+	);
+});
+```
+9. added Test in line
+```
+it('should remove an entry from the model', function () {
+	// TODO: write test
+	var todo = { id: 42, title: "my todo", completed: true };
+	setUpModel([todo]);		
+
+	subject.setView("");
+	view.trigger("itemRemove", { id: 42 });
+
+	expect(model.remove).toHaveBeenCalledWith(42, jasmine.any(Function));
+});
 ```
 9. added Test in line
 ```
