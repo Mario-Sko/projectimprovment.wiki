@@ -10,7 +10,7 @@ The application loads slowly. It use frameworks like jquery and font libraries. 
 
 ![](https://github.com/Mario-Sko/projectimprovment/blob/master/CompetitorAppImage/auditDesktop.PNG)
 
-**The result for the Perfomance with a DSL Internet is:
+**The result for the Perfomance with a DSL Internet is:**
 ![](https://github.com/Mario-Sko/projectimprovment/blob/master/CompetitorAppImage/Performance.PNG)
 
 **Improvement for the Performance:**
