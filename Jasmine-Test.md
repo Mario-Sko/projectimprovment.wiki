@@ -123,11 +123,3 @@ it('should remove an entry from the model', function () {
 	expect(model.remove).toHaveBeenCalledWith(42, jasmine.any(Function));
 });
 ```
-9. added Test in line
-```
-
-```
-10. added Test in line
-```
-
-```
