@@ -1,6 +1,6 @@
 I used the Chrome DevTools
 
-The application loads quite quickly. It is written in pure javascript and it doesn't have any images, videos, font libraries, etc. The app doesn't load anythings from external CDN servers either. The load tests were made by different network speeds. Result examples will be attached as images below later.
+The application loads quite quickly. It is written in pure JavaScript and it doesn't have any images, videos, font libraries, etc. The app doesn't load anythings from external CDN servers. The load tests were made by different network speeds. The Results are:
 
 
 ### Page Load - Normal Internet Speed
