@@ -18,13 +18,19 @@ The application loads quite quickly. It is written in pure JavaScript and it doe
 ### Deleting Todos
 ![](https://github.com/Mario-Sko/projectimprovment/blob/master/openClassroomsAppImage/delete.PNG)
 
-After fixing bugs the TodoListMe has better results in the audits than the competitor Todo app. Almost all categories has 100 procents. The results are:
+After fixing bugs the TodoListMe has better results in the audits than the competitor Todo app. Almost all categories has 100 percents. 
+
+![](https://github.com/Mario-Sko/projectimprovment/blob/master/openClassroomsAppImage/auditDesktop.PNG)
+
+The results are:
 
 After bug fixing:
 * Performance: 100
 * Accessibility: 100
 * Best Practices: 93
 * SEO: 100
+
+
 
 The Progressive Web App run not correctly.
 The Progressive Web App is an ultra optimized website for mobile, able to use some features of this device, such as the camera. Users access Progessive Web App from their browser and download its content as and when browsing. 
