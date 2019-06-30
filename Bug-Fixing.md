@@ -54,61 +54,63 @@ Store.prototype.save = function (updateData, callback, id) {
 
 **Fix:**
 
- ```
-    Store.prototype.save = function (updateData, callback, id) {
-    var data = JSON.parse(localStorage[this._dbName]);
 ```
-    ``var todos = data.todos;``
+Store.prototype.save = function (updateData, callback, id) {
+	var data = JSON.parse(localStorage[this._dbName]);
+	var todos = data.todos;
 
-    ``callback = callback || function () {};``
+	callback = callback || function () {};
 
-    ``var sameId = "true"``
-    ``var updateClick = "true"``
+	var sameId = "true"
+	var updateClick = "true"
 	
-     ``// If an ID was actually given, find the item and update each property``
-
-      ``if (id) {``
-	``updateClick = "wrong"``
-	``for (var i = 0; i < todos.length; i++) {``
-	    ``if (todos[i].id === id) {``
-		``for (var key in updateData) {``
-		   ``todos[i][key] = updateData[key];``
-		``}``
-		``break;``
-	      ``}``		
-	   ``}``
+	// If an ID was actually given, find the item and update each property
+	if (id) {	
+		updateClick = "wrong"
+		for (var i = 0; i < todos.length; i++) {
+			if (todos[i].id === id) {
+				for (var key in updateData) {
+					todos[i][key] = updateData[key];
+				}
+				break;
+			}
+					
+		}
 	
-	  ``localStorage[this._dbName] = JSON.stringify(data);``
-	  ``callback.call(this, todos);``
+		localStorage[this._dbName] = JSON.stringify(data);
+		callback.call(this, todos);
 				
-	``} else {``		
-	  ``var newId = ""; ``
-	  ``var charset = "0123456789";	``
-						
-	   ``while(sameId == "true"){``
-	     ``// Generate an ID``									
-	     ``for (var i = 0; i < 6; i++) {``
-     		``newId += charset.charAt(Math.floor(Math.random() * charset.length));``
-	      ``}``
-	      ``sameId = "false" ``
-	      ``for(let i = 0; i < todos.length; i++){``
-	           ``if(todos[i].id == newId ){``
-		       ``sameId = "true"     		 ``
-			``i = todos.length``
-      		     ``}``
-	         ``}``
-	     ``}``
+		} else {
 			
-	      ``// Assign an ID``
-	      ``updateData.id = parseInt(newId);``
-              ``console.log("update :" + updateData.id)``
-	      ``updateClick = "true"``
-	      ``todos.push(updateData);``
-	      ``localStorage[this._dbName] = JSON.stringify(data);``
-	      ``callback.call(this, [updateData]);					``
-	    ``}``		
-	``};``
-
+			var newId = ""; 
+	    	        var charset = "0123456789";	
+						
+	     	         while(sameId == "true"){
+				// Generate an ID
+											
+	 			for (var i = 0; i < 6; i++) {
+     				      newId += charset.charAt(Math.floor(Math.random() * charset.length));
+				}
+				sameId = "false" 
+				for(let i = 0; i < todos.length; i++){
+			               if(todos[i].id == newId ){
+			      	                sameId = "true"     		 
+						i = todos.length
+      			                }	
+				}	    		
+			}
+			
+			// Assign an ID
+			updateData.id = parseInt(newId);
+			updateClick = "true"
+			todos.push(updateData);
+			localStorage[this._dbName] = JSON.stringify(data);
+			callback.call(this, [updateData]);					
+		}
+		
+	};   
+```
+  
 ## 3. Bug
 
 The app has a responsive web design and there are CSS declaration for different viewports in the css/index.css. 
