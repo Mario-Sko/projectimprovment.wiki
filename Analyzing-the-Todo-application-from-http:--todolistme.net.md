@@ -1,8 +1,10 @@
-The competitor site http://todolistme.net/
+The site of the competitor's application: http://todolistme.net/
 
-The competitor application has more feature than the OpenClassrooms Todo application. Added features are: You able to create and manage different todo list, schedule the todo to calendar dates,… .  You are able also to drag and drop the todo to an other section.  It also uses local storage.
+I used the Chrome DevTools
 
-The application loads slowly. It use frameworks like jquery and font libraries. The result of the Audits are not so good than the results of the application of the OpenClassrooms. The results from the Audits are:
+The competitor application has more feature than the OpenClassrooms Todo application. Added features are: You able to create and manage different todo list, schedule the todo to calendar dates,… .  You are able also to drag and drop the todo to an other section.  It uses also local storage.
+
+The application uses frameworks like jquery and font libraries. It loads slowly. The result of the Audits are not so good than the results of the application of the OpenClassrooms. The results from the Audits are:
 * Performance: 49
 * Accessibility: 47
 * Best Practices: 71
