@@ -1,7 +1,7 @@
 # Architecture
 
 ## About the Application
-The app is written in Vanilla JS with MVC (Model View Controller)
+The app is written in JavaScript and MVC (Model View Controller)
 
 _Model_ is the place where all data is stored and doesn’t know about the views and controllers
 _View_ is what the user can see. Besides the user are able to interact with the app
