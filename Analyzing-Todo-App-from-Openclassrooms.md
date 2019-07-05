@@ -1,12 +1,11 @@
-I used the Chrome DevTools
 
-The application is written in JavaScript and it doesn't have any images, font libraries, etc. It doesn't load anythings from external CDN servers. The application loads quite quickly.  The load tests were made by different network speeds. The 
 
-**Results of the Analysing:**
+###Results of the Analysing:
 
-The app is loaded in normal DSL speed, in 3G fast speed and 3G slow speed for mobile internet. There are no extreme test results. If the internet slower, than the page loading takes longer. The files are small. Thus, the page loads generally fast. The app doesn’t load files from other pages. Thus, the user’s browser must not perform a domain lookup and the page loading is faster. 
+I used the Chrome DevTools in the private mode. There are no extreme test results. If the internet slower, than the page loading takes longer.  The application is written in JavaScript and the files are small. Thus, the page loads generally fast. The app doesn't have any images, font libraries, etc. It doesn't load anythings from external CDN servers or from other pages. Thus, the user’s browser must not perform a domain lookup and the page loading is faster. The load tests were made by different network speeds.  
 
-Results are:
+##Results are for loading normal DSL speed, in 3G fast speed and 3G slow speed:
+
 ### Page Load - Normal Internet Speed
 ![](https://github.com/Mario-Sko/projectimprovment/blob/master/openClassroomsAppImage/loadingAppNormalInternet.PNG)
 
