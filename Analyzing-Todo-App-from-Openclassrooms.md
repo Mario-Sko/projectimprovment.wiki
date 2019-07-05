@@ -3,7 +3,7 @@
 ## Results of the Analysing:
 
 I used the Chrome DevTools in the private mode. There are no extreme test results. If the internet slower, than the page loading takes longer.  The application is written in JavaScript and the files are small. Thus, the page loads generally fast. The app doesn't have any images, font libraries, etc. It doesn't load anythings from external CDN servers or from other pages. Thus, the user’s browser must not perform a domain lookup and the page loading is faster. The load tests were made by different network speeds.  
-If the user put new idem or delete items the saving and deleting are fast because there a local fake database and the information are sent to a database to server
+If the user puts new idem or delete items, the saving and deleting are fast because there a local fake database and the information are sent to a database to server
 
 ## Performance Results for the App:
 
