@@ -1,6 +1,6 @@
 I used the Chrome DevTools
 
-The application is written in pure JavaScript and it doesn't have any images, font libraries, etc. It doesn't load anythings from external CDN servers. The application loads quite quickly.  The load tests were made by different network speeds. The Results are:
+The application is written in JavaScript and it doesn't have any images, font libraries, etc. It doesn't load anythings from external CDN servers. The application loads quite quickly.  The load tests were made by different network speeds. The Results are:
 
 ### Page Load - Normal Internet Speed
 ![](https://github.com/Mario-Sko/projectimprovment/blob/master/openClassroomsAppImage/loadingAppNormalInternet.PNG)
