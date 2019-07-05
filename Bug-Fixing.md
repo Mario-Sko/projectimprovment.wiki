@@ -122,7 +122,7 @@ There is no viewport code in the index.html file
 `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
 
 ## 4. Bug
-The label tag with the for attribute has no id attribute in the input tag. But it should be equal to the id attribute of the related element to bind them together.
+The label tag with the for attribute has no id attribute in the input tag. But it should be equal to the id attribute of the related element to bind them together. I added the ID code in the line 16 in the index.html file.
 
 **Bug:**
 
